@@ -18,7 +18,7 @@ Brand, StoreRoom, Custodian, Student, Loan, ConditionReport, and the enum LoanSt
 ## Steps to run the API
 
 1. Install Java 21 and PostgreSQL, and make sure the `JAVA_HOME` environment variable points to the JDK 21 folder.
-2. In pgAdmin, create an empty database named `laptop_system_db`.
+2. In pgAdmin, create an empty database named `lms_db`.
 3. Open `src/main/resources/application.properties` and set `spring.datasource.password` to your PostgreSQL password (the default user is `postgres`).
 4. From the project folder, run:
    - Windows: `.\mvnw spring-boot:run`
